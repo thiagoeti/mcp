@@ -12,15 +12,15 @@ Siga na ordem. Cada aula usa o código da anterior e termina com um exercício.
 
 | Aula | Pergunta que responde |
 |---|---|
-| [`basics`](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-basics-readme-md) | O que é MCP e quando usar? |
-| [`build`](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-build-readme-md) | Como crio o primeiro servidor? |
-| [`capabilities`](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-capabilities-readme-md) | Ferramenta, recurso ou prompt: qual escolher? |
-| [`connect`](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-connect-readme-md) | Como ligo o servidor ao agente? |
-| [`design`](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-design-readme-md) | Como faço o modelo escolher a ferramenta certa? |
-| [`errors`](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-errors-readme-md) | Como o agente se recupera de uma falha? |
-| [`inspect`](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-inspect-readme-md) | Como testo sem depender do modelo? |
-| [`protect`](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-protect-readme-md) | Como evito acesso e uso indevidos? |
-| [`publish`](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-publish-readme-md) | Como entrego para outras pessoas? |
+| `basics` | [O que é MCP e quando usar?](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-basics-readme-md) |
+| `build` | [Como crio o primeiro servidor?](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-build-readme-md) |
+| `capabilities` | [Ferramenta, recurso ou prompt: qual escolher?](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-capabilities-readme-md) |
+| `connect` | [Como ligo o servidor ao agente?](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-connect-readme-md) |
+| `design` | [Como faço o modelo escolher a ferramenta certa?](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-design-readme-md) |
+| `errors` | [Como o agente se recupera de uma falha?](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-errors-readme-md) |
+| `inspect` | [Como testo sem depender do modelo?](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-inspect-readme-md) |
+| `protect` | [Como evito acesso e uso indevidos?](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-protect-readme-md) |
+| `publish` | [Como entrego para outras pessoas?](https://ai.thiagoeti.dev/mcp#doc-mcp-guide-publish-readme-md) |
 
 Depois das aulas, veja o [exemplo completo](https://ai.thiagoeti.dev/mcp#doc-mcp-server-readme-md), com HTTP, ElysiaJS e PostgreSQL.
 
